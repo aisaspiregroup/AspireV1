@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { CheckCircle, ChevronDown, ChevronRight } from "lucide-react";
 import { useNavigate } from "react-router-dom";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import NavBar from "@/components/NavBar";
 
 // Types for the experience timeline
@@ -19,7 +19,10 @@ interface YearGroup {
 const Projects = () => {
   const navigate = useNavigate();
 
-
+  // Scroll to top when component mounts
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
 
   // Group experience data by year
   const experienceByYear: YearGroup[] = [

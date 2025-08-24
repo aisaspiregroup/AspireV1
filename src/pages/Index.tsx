@@ -744,7 +744,51 @@ Dist- Salem, Tamilnadu, Pin – 636016</span>
           
           {/* Footer Links - Single Row at Bottom */}
           <div className="mt-16 pt-8 border-t border-white/20">
-            
+            <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+              <div className="text-white/60 text-sm font-light" style={{fontFamily: 'Manrope, sans-serif'}}>
+                © 2024 Aspire Industrial Solutions LLP. All rights reserved.
+              </div>
+              
+              {/* Social Media Icons */}
+              <div className="flex items-center gap-4">
+                <a 
+                  href="https://www.facebook.com/share/19sJ62Upc6/" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-white/60 hover:text-blue-500 transition-colors duration-200"
+                  aria-label="Follow us on Facebook"
+                >
+                  <Facebook size={20} />
+                </a>
+                <a 
+                  href="https://instagram.com" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-white/60 hover:text-pink-500 transition-colors duration-200"
+                  aria-label="Follow us on Instagram"
+                >
+                  <Instagram size={20} />
+                </a>
+                <a 
+                  href="https://twitter.com" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-white/60 hover:text-blue-400 transition-colors duration-200"
+                  aria-label="Follow us on Twitter"
+                >
+                  <Twitter size={20} />
+                </a>
+                <a 
+                  href="https://linkedin.com" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-white/60 hover:text-blue-600 transition-colors duration-200"
+                  aria-label="Follow us on LinkedIn"
+                >
+                  <Linkedin size={20} />
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </footer>
